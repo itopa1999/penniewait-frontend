@@ -41,7 +41,7 @@ export const PinChallengeType = {
 } as const;
 
 /**
- * Union type of all valid values — this is what you use in type positions,
+ * Union type of all valid values  this is what you use in type positions,
  * exactly like you'd use the enum name before.
  */
 export type PinChallengeType =

@@ -216,7 +216,7 @@ function PrivacyContent() {
         </div>
 
         <p className="mb-1 text-[12px]" style={{ color: themeColors.mid }}>
-          Step 4 of 5
+          Step 5 of 6
         </p>
 
         <h1

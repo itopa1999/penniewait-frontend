@@ -1,11 +1,13 @@
 // src/app/router.tsx
 import { createBrowserRouter } from 'react-router-dom'
 import MobileOnlyGuard from '../components/onboarding/MobileOnlyGuard'
+import AppRouterLayout from '../components/layout/AppRouterLayout'
 // ─── Onboarding / Public ────────────────────────────────
 import LandingPage from '../pages/onboarding/LandingPage'
 import WelcomePage from '../pages/onboarding/WelcomePage'
 import HowItWorksPage from '../pages/onboarding/HowItWorksPage'
 import AboutPage from '../pages/onboarding/AboutPage'
+import WalletPage from '../pages/onboarding/WalletPage'
 
 // ─── Onboarding steps (legal acceptance during onboarding) ──
 import OnboardingAgreementPage from '../pages/onboarding/OnboardingAgreementPage'
@@ -19,10 +21,11 @@ import ForgotPasswordPage from '../pages/auth/ForgotPasswordPage'
 import VerifyEmailPage from '../pages/auth/VerifyEmailPage'
 import PinSetupPage from '../pages/auth/PinSetupPage'
 import VerifyBvnPage from '../pages/auth/VerifyBvnPage'
+import AuthBankSetupPage from '../pages/auth/AuthBankSetupPage'
 
 // ─── Legal ──────────────────────────────────────────────
-import TermsPage from '../pages/legal/TermsPage'
-import PrivacyPage from '../pages/legal/PrivacyPage'
+import LegalPage from '../pages/legal/LegalPage'
+import CookiesPage from '../pages/legal/CookiesPage'
 
 // ─── Dashboard ──────────────────────────────────────────
 import DashboardPage from '../pages/dashboard/DashboardPage'
@@ -91,19 +94,25 @@ import RouteErrorPage from '../pages/error/RouteErrorPage'
 
 export const router = createBrowserRouter([
   {
+    element: <AppRouterLayout />,
     errorElement: <RouteErrorPage />,
     children: [
       // ───────────────────────────────────────────────────
       // Onboarding / Public
       // ───────────────────────────────────────────────────
       { path: '/', element: <LandingPage /> },
+      { path: '/about', element: <AboutPage /> },
+      { path: '/wallet', element: <WalletPage /> },
+      { path: '/how-it-works', element: <HowItWorksPage /> },
+      { path: '/legal', element: <LegalPage /> },
+      { path: '/legal/terms', element: <LegalPage /> },
+      { path: '/legal/privacy', element: <LegalPage /> },
+      { path: '/legal/cookies', element: <CookiesPage /> },
 
       {
         element: <MobileOnlyGuard />,
         children: [
           { path: '/welcome', element: <WelcomePage /> },
-          { path: '/how-it-works', element: <HowItWorksPage /> },
-          { path: '/about', element: <AboutPage /> },
           { path: '/support', element: <SupportPage /> },
 
 
@@ -114,6 +123,7 @@ export const router = createBrowserRouter([
           { path: '/auth/register', element: <RegisterPage /> },
           { path: '/auth/forgot-password', element: <ForgotPasswordPage /> },
           { path: '/auth/verify-email', element: <VerifyEmailPage /> },
+          { path: '/auth/bank-setup', element: <AuthBankSetupPage /> },
           { path: '/auth/pin-setup', element: <PinSetupPage /> },
           { path: '/auth/verify-bvn', element: <VerifyBvnPage /> },
 
@@ -125,12 +135,6 @@ export const router = createBrowserRouter([
           { path: '/onboarding/agreement', element: <OnboardingAgreementPage /> },
           { path: '/onboarding/privacy', element: <OnboardingPrivacyPage /> },
           { path: '/onboarding/terms', element: <OnboardingTermsPage /> },
-
-          // ───────────────────────────────────────────────────
-          // Legal
-          // ───────────────────────────────────────────────────
-          { path: '/legal/terms', element: <TermsPage /> },
-          { path: '/legal/privacy', element: <PrivacyPage /> },
 
           // ───────────────────────────────────────────────────
           // Dashboard

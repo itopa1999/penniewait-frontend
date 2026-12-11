@@ -164,11 +164,21 @@ export function useOnboarding(): UseOnboardingReturn {
         OnboardingStage.Register
 
       const parsed = applyStage(raw)
+      const responseNextStage = response.nextStage
+        ? parseOnboardingStage(response.nextStage)
+        : getNextStage(parsed)
+      const next =
+        responseNextStage === OnboardingStage.Register
+          ? getNextStage(parsed)
+          : responseNextStage
 
-      if (parsed === OnboardingStage.Completed) {
+      if (
+        parsed === OnboardingStage.Completed ||
+        next === OnboardingStage.Completed
+      ) {
         navigate('/dashboard', { replace: true })
       } else {
-        goToStage(getNextStage(parsed))
+        goToStage(next)
       }
 
       return parsed

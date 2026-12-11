@@ -1,11 +1,12 @@
 export const OnboardingStage = {
   Register: 1,
   Verify: 2,
-  Pin: 3,
-  Agreement: 4,
-  Privacy: 5,
-  Terms: 6,
-  Completed: 7,
+  Bank: 3,
+  Pin: 4,
+  Agreement: 5,
+  Privacy: 6,
+  Terms: 7,
+  Completed: 8,
 } as const
 
 export type OnboardingStage =
@@ -39,12 +40,20 @@ export const ONBOARDING_STAGES: Record<OnboardingStage, OnboardingStageMeta> = {
     order: 2,
     isPublic: true,
   },
+  [OnboardingStage.Bank]: {
+    stage: OnboardingStage.Bank,
+    key: 'Bank',
+    label: 'Add your bank account',
+    route: '/auth/bank-setup',
+    order: 3,
+    isPublic: false,
+  },
   [OnboardingStage.Pin]: {
     stage: OnboardingStage.Pin,
     key: 'Pin',
     label: 'Set transaction PIN',
     route: '/auth/pin-setup',
-    order: 3,
+    order: 4,
     isPublic: false,
   },
   [OnboardingStage.Agreement]: {
@@ -52,7 +61,7 @@ export const ONBOARDING_STAGES: Record<OnboardingStage, OnboardingStageMeta> = {
     key: 'Agreement',
     label: 'User agreement',
     route: '/onboarding/agreement',
-    order: 4,
+    order: 5,
     isPublic: false,
   },
   [OnboardingStage.Privacy]: {
@@ -60,7 +69,7 @@ export const ONBOARDING_STAGES: Record<OnboardingStage, OnboardingStageMeta> = {
     key: 'Privacy',
     label: 'Privacy policy',
     route: '/onboarding/privacy',
-    order: 5,
+    order: 6,
     isPublic: false,
   },
   [OnboardingStage.Terms]: {
@@ -68,7 +77,7 @@ export const ONBOARDING_STAGES: Record<OnboardingStage, OnboardingStageMeta> = {
     key: 'Terms',
     label: 'Terms of service',
     route: '/onboarding/terms',
-    order: 6,
+    order: 7,
     isPublic: false,
   },
   [OnboardingStage.Completed]: {
@@ -76,7 +85,7 @@ export const ONBOARDING_STAGES: Record<OnboardingStage, OnboardingStageMeta> = {
     key: 'Completed',
     label: 'Complete',
     route: '/dashboard',
-    order: 7,
+    order: 8,
     isPublic: false,
   },
 }

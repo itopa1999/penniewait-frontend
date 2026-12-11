@@ -289,31 +289,31 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     icon: LayoutGrid,
     title: 'Choose a Category',
     body:
-      'Pick the category that best fits this wallet — Food, Transport, Rent, Health, and more. Categories help you see where your money is going and personalize your dashboard.',
+      'Pick the category that best fits this wallet  Food, Transport, Rent, Health, and more. Categories help you see where your money is going and personalize your dashboard.',
   },
   step3: {
     icon: Building2,
     title: 'Where should releases go?',
     body:
       'Four options:\n\n' +
-      '• Send to Bank Account — releases go straight to your linked bank.\n' +
-      '• Keep in Wallet Balance — releases stay in this wallet; pay bills or withdraw anytime.\n' +
-      '• Send to Main Account — releases go back to your main PENNIEWAIT balance.\n' +
-      '• Pay Utilities — releases auto-fund airtime, data, cable TV, or electricity.\n\n' +
+      '• Send to Bank Account  releases go straight to your linked bank.\n' +
+      '• Keep in Wallet Balance  releases stay in this wallet; pay bills or withdraw anytime.\n' +
+      '• Send to Main Account  releases go back to your main PENNIEWAIT balance.\n' +
+      '• Pay Utilities  releases auto-fund airtime, data, cable TV, or electricity.\n\n' +
       'Pick whichever fits how you want to use the money. You can always change it later.',
   },
   step4bank: {
     icon: Landmark,
     title: 'Link your bank account',
     body:
-      'You chose to send releases to a bank account. Pick one from your saved accounts — PENNIEWAIT will send each release to this account within minutes of the scheduled time.\n\n' +
+      'You chose to send releases to a bank account. Pick one from your saved accounts  PENNIEWAIT will send each release to this account within minutes of the scheduled time.\n\n' +
       'Don\'t have one saved? Tap "Add bank account" to link a new one.',
   },
   step4utilities: {
     icon: Receipt,
     title: 'Set up your utility',
     body:
-      'You chose to pay utilities. Pick which utility this wallet should fund — Airtime, Data, Cable TV, or Electricity — then enter the details PENNIEWAIT needs to send each release to your biller.\n\n' +
+      'You chose to pay utilities. Pick which utility this wallet should fund  Airtime, Data, Cable TV, or Electricity  then enter the details PENNIEWAIT needs to send each release to your biller.\n\n' +
       'Each scheduled release will top up this utility automatically.',
   },
   step4info: {
@@ -327,17 +327,17 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     title: 'Target & Schedule',
     body:
       'Choose the amount to set aside and when it should become available.\n\n' +
-      '• Target Amount — the amount you want to put in this wallet.\n' +
-      '• PENNIEWAIT Fee — a one-time fee charged at creation.\n' +
-      '• Release Amount — how much comes out per release.\n' +
-      '• Schedule Type — Once, Hourly, Daily, Weekly, Monthly, Quarterly, Yearly, or Custom.\n' +
-      '• Preview — tap "Preview Schedule" to see the full timeline before you proceed.',
+      '• Target Amount  the amount you want to put in this wallet.\n' +
+      '• PENNIEWAIT Fee  a one-time fee charged at creation.\n' +
+      '• Release Amount  how much comes out per release.\n' +
+      '• Schedule Type  Once, Hourly, Daily, Weekly, Monthly, Quarterly, Yearly, or Custom.\n' +
+      '• Preview  tap "Preview Schedule" to see the full timeline before you proceed.',
   },
   step6: {
     icon: CheckCircle,
     title: 'Review & Confirm',
     body:
-      'Double-check everything here — the target amount, category, payout destination, schedule, and start date. If everything looks right, tap "Create Wallet" and enter your PIN. That\'s it!',
+      'Double-check everything here  the target amount, category, payout destination, schedule, and start date. If everything looks right, tap "Create Wallet" and enter your PIN. That\'s it!',
   },
 }
 
@@ -1328,7 +1328,7 @@ export default function CreateWallet() {
             style={{ color: themeColors.mid }}
           >
             Scheduled wallets aren't available right now. We're rolling this
-            out gradually — please check back shortly.
+            out gradually  please check back shortly.
           </p>
 
           <button
@@ -1381,7 +1381,7 @@ export default function CreateWallet() {
             <span style={{ color: themeColors.charcoal, fontWeight: 600 }}>
               "{name}"
             </span>{' '}
-            is now active. Your releases start on schedule — you can sit back and
+            is now active. Your releases start on schedule  you can sit back and
             let PENNIEWAIT handle it.
           </p>
 
@@ -1467,7 +1467,7 @@ export default function CreateWallet() {
                   style={{ color: themeColors.mid }}
                 >
                   Turn on automation so PENNIEWAIT refills this wallet when it runs
-                  low — no more coming back to set it up again.
+                  low  no more coming back to set it up again.
                 </p>
               </div>
             </div>
@@ -1622,7 +1622,7 @@ export default function CreateWallet() {
         >
           This is a{' '}
           <strong style={{ color: themeColors.charcoal }}>one-time</strong>{' '}
-          charge. Nothing else is deducted after this — every release arrives at
+          charge. Nothing else is deducted after this  every release arrives at
           its full amount.
         </p>
 
@@ -1774,7 +1774,7 @@ export default function CreateWallet() {
                 className="mt-0.5 text-[11px] leading-[1.5]"
                 style={{ color: themeColors.mid }}
               >
-                Pick a preset like "Transport" or "Rent" —
+                Pick a preset like "Transport" or "Rent" 
                 we'll prefill everything. You can still edit.
               </p>
             </div>
@@ -1825,7 +1825,7 @@ export default function CreateWallet() {
                 style={{ color: themeColors.charcoal }}
               >
                 We've prefilled this from a template. Feel free to change
-                anything — nothing is locked.
+                anything  nothing is locked.
               </p>
             </div>
           </div>
@@ -1838,7 +1838,7 @@ export default function CreateWallet() {
             borderColor: themeColors.border,
           }}
         >
-          {/* STEP 1 — Details */}
+          {/* STEP 1  Details */}
           {currentStep === 1 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -1985,7 +1985,7 @@ export default function CreateWallet() {
             </div>
           )}
 
-          {/* STEP 2 — Category */}
+          {/* STEP 2  Category */}
           {currentStep === 2 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2129,7 +2129,7 @@ export default function CreateWallet() {
             </div>
           )}
 
-          {/* STEP 3 — Payout destination */}
+          {/* STEP 3  Payout destination */}
           {currentStep === 3 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2264,7 +2264,7 @@ export default function CreateWallet() {
                       className="mt-0.5 text-[12px] leading-[1.5]"
                       style={{ color: themeColors.mid }}
                     >
-                      Releases stay in this wallet — pay bills inside PENNIEWAIT or withdraw to your bank.
+                      Releases stay in this wallet  pay bills inside PENNIEWAIT or withdraw to your bank.
                     </p>
                   </div>
                   <div
@@ -2430,7 +2430,7 @@ export default function CreateWallet() {
             </div>
           )}
 
-          {/* STEP 4 — Setup */}
+          {/* STEP 4  Setup */}
           {currentStep === 4 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -3187,7 +3187,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Releases stay in this wallet
                       </strong>{' '}
-                      — Each scheduled release adds money to this wallet's
+                       Each scheduled release adds money to this wallet's
                       available balance. It does not leave PENNIEWAIT automatically.
                     </p>
                   </div>
@@ -3204,7 +3204,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Pay bills inside PENNIEWAIT
                       </strong>{' '}
-                      — Use the wallet balance to pay electricity, water,
+                       Use the wallet balance to pay electricity, water,
                       internet, cable TV, airtime, and other supported billers
                       directly in the app.
                     </p>
@@ -3222,7 +3222,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Withdraw anytime
                       </strong>{' '}
-                      — Whenever you want, move the balance to any linked bank
+                       Whenever you want, move the balance to any linked bank
                       account. No schedule, no waiting for the next release.
                     </p>
                   </div>
@@ -3239,7 +3239,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Unused money is kept
                       </strong>{' '}
-                      — Whatever you don't spend before the next scheduled
+                       Whatever you don't spend before the next scheduled
                       release stays in your wallet available balance. Nothing
                       is discarded.
                     </p>
@@ -3257,7 +3257,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         No bank required to start
                       </strong>{' '}
-                      — The wallet works whether or not you have a linked bank
+                       The wallet works whether or not you have a linked bank
                       account. You only need one when you actually withdraw.
                     </p>
                   </div>
@@ -3290,8 +3290,8 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Releases go back to your main account
                       </strong>{' '}
-                      — Each scheduled release is added to your main PENNIEWAIT
-                      balance — the same balance you fund and use across the
+                       Each scheduled release is added to your main PENNIEWAIT
+                      balance  the same balance you fund and use across the
                       app.
                     </p>
                   </div>
@@ -3308,7 +3308,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Not a separate wallet
                       </strong>{' '}
-                      — This is your main account, not a new wallet or a
+                       This is your main account, not a new wallet or a
                       locked reserve. The money is simply yours again.
                     </p>
                   </div>
@@ -3325,7 +3325,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Spend it freely
                       </strong>{' '}
-                      — Use it to fund other wallets, pay bills inside PENNIEWAIT, or
+                       Use it to fund other wallets, pay bills inside PENNIEWAIT, or
                       withdraw to your bank. It behaves like any other money in
                       your main balance.
                     </p>
@@ -3343,7 +3343,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         No bank account required
                       </strong>{' '}
-                      — This wallet works fully without a linked bank account.
+                       This wallet works fully without a linked bank account.
                     </p>
                   </div>
                 </div>
@@ -3351,7 +3351,7 @@ export default function CreateWallet() {
             </div>
           )}
 
-          {/* STEP 5 — Target & Schedule */}
+          {/* STEP 5  Target & Schedule */}
           {currentStep === 5 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -4272,7 +4272,7 @@ export default function CreateWallet() {
             </div>
           )}
 
-          {/* STEP 6 — Review */}
+          {/* STEP 6  Review */}
           {currentStep === 6 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -5019,7 +5019,7 @@ export default function CreateWallet() {
           <div className="space-y-2 text-[13px] leading-[1.65]">
             {currentTour.body.split('\n').map((line, i) => {
               if (line.startsWith('•')) {
-                const [label, ...rest] = line.slice(1).trim().split('—')
+                const [label, ...rest] = line.slice(1).trim().split('')
                 return (
                   <div key={i} className="flex items-start gap-2">
                     <span
@@ -5030,7 +5030,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         {label.trim()}
                       </strong>
-                      {rest.length > 0 && ` — ${rest.join('—').trim()}`}
+                      {rest.length > 0 && `  ${rest.join('').trim()}`}
                     </p>
                   </div>
                 )

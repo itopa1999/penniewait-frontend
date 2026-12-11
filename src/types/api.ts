@@ -84,6 +84,7 @@ const redirectToLogin = () => {
     '/auth/register',
     '/auth/forgot-password',
     '/auth/verify-email',
+    '/auth/bank-setup',
     '/auth/pin-setup',
     '/error/403',
     '/error/423',

@@ -19,6 +19,7 @@ const PUBLIC_PAGES = [
   '/auth/register',
   '/auth/forgot-password',
   '/auth/verify-email',
+  '/auth/bank-setup',
   '/auth/pin-setup',
   '/auth/verify-bvn',
   '/legal/terms',
@@ -51,6 +52,7 @@ const EXCLUDED_REDIRECT_PAGES = [
   '/support',
   '/auth/pin-setup',
   '/auth/verify-email',
+  '/auth/bank-setup',
   // Onboarding steps
   '/onboarding/agreement',
   '/onboarding/privacy',
@@ -60,6 +62,7 @@ const EXCLUDED_REDIRECT_PAGES = [
 // Pages where clicking the logo should do nothing (to protect onboarding flow)
 const LOCKED_LOGO_PAGES = [
   '/auth/pin-setup',
+  '/auth/bank-setup',
   '/onboarding/agreement',
   '/onboarding/privacy',
   '/onboarding/terms',

@@ -213,7 +213,7 @@ export default function TrusteeCreateConsentPage() {
             style={{ color: themeColors.mid }}
           >
             {accepted
-              ? `${data?.ownerFirstName ?? 'The wallet owner'} has been notified. You'll receive an email whenever they request a release — you'll have 3 hours to approve or reject each one.`
+              ? `${data?.ownerFirstName ?? 'The wallet owner'} has been notified. You'll receive an email whenever they request a release  you'll have 3 hours to approve or reject each one.`
               : `${data?.ownerFirstName ?? 'The wallet owner'} has been notified. Nothing else is required from you.`}
           </p>
 
@@ -242,7 +242,7 @@ export default function TrusteeCreateConsentPage() {
                   <strong style={{ color: themeColors.charcoal }}>
                     {data?.trusteeEmail}
                   </strong>
-                  . No app, no account, no signup — just click the link in
+                  . No app, no account, no signup  just click the link in
                   the email.
                 </p>
               </div>
@@ -253,7 +253,7 @@ export default function TrusteeCreateConsentPage() {
     )
   }
 
-  /* ─── Ready — show invitation details + accept/decline ─── */
+  /* ─── Ready  show invitation details + accept/decline ─── */
   if (!data) return null
 
   const isSubmitting = state === 'submitting'
@@ -307,7 +307,7 @@ export default function TrusteeCreateConsentPage() {
           >
             {data.ownerFirstName} wants you to approve every money release
             from certain wallets. Nothing leaves those wallets without your
-            say-so — even they can't bypass it.
+            say-so  even they can't bypass it.
           </p>
 
           <div
@@ -326,7 +326,7 @@ export default function TrusteeCreateConsentPage() {
           </div>
         </div>
 
-        {/* How it works — three bullets */}
+        {/* How it works  three bullets */}
         <div
           className="mt-4 rounded-[16px] border p-4"
           style={{
@@ -364,7 +364,7 @@ export default function TrusteeCreateConsentPage() {
                   style={{ color: themeColors.mid }}
                 >
                   When {data.ownerFirstName} wants to release money, we email
-                  you a link — no app or account needed.
+                  you a link  no app or account needed.
                 </p>
               </div>
             </div>
@@ -568,7 +568,7 @@ export default function TrusteeCreateConsentPage() {
               <textarea
                 value={declineReason}
                 onChange={(e) => setDeclineReason(e.target.value)}
-                placeholder="Optional — help the owner understand"
+                placeholder="Optional  help the owner understand"
                 rows={3}
                 maxLength={500}
                 className="w-full resize-none rounded-[10px] border px-3 py-2 text-[13px] outline-none"

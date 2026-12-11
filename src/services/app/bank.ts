@@ -40,6 +40,11 @@ export interface SaveBankResponse {
   bankInstitution: string
   isDefault: boolean
   status: string
+  notification: boolean
+  isOnboarding: boolean
+  currentStage: string
+  currentStageValue: number
+  nextStage: string
 }
 
 export interface SavedBank {

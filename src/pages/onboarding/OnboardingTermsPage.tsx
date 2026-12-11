@@ -110,7 +110,7 @@ function TermsContent() {
         return
       }
 
-      // Final legal doc — applyStageFromResponse detects Completed and navigates to /dashboard
+      // Final legal doc  applyStageFromResponse detects Completed and navigates to /dashboard
       applyStageFromResponse(res.data)
     } catch {
       setAcceptError('Something went wrong. Please try again.')
@@ -217,7 +217,7 @@ function TermsContent() {
         </div>
 
         <p className="mb-1 text-[12px]" style={{ color: themeColors.mid }}>
-          Step 5 of 5
+          Step 6 of 6
         </p>
 
         <h1

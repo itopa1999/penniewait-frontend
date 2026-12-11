@@ -1,7 +1,9 @@
 export const colors = {
-  green: '#176B45',
-  greenLight: '#E8F4ED',
-  greenMid: '#20885A',
+  green: '#0E7A41',
+  greenLight: '#E2F5E9',
+  greenMid: '#16A34A',
+  greenDeep: '#0A5C33',
+  greenBright: '#22C55E',
 
   trustee: '#3B82F6',
   trusteeLight: '#EFF6FF',
@@ -10,12 +12,12 @@ export const colors = {
   circleLight: '#F5F3FF',
   circleMid: '#A78BFA',
 
-  charcoal: '#111827',
-  mid: '#6B7280',
-  light: '#9CA3AF',
+  charcoal: '#0F1D16',
+  mid: '#5F6F66',
+  light: '#93A39A',
 
-  border: '#E4EBE6',
-  background: '#F3F7F4',
+  border: '#E0EEE4',
+  background: '#EDF7F0',
   card: '#FFFFFF',
 
   warning: '#DC6803',
@@ -27,9 +29,11 @@ export const colors = {
 } as const
 
 export const darkColors = {
-  green: '#55D994',
+  green: '#4ADE80',
   greenLight: '#153B2B',
-  greenMid: '#38B977',
+  greenMid: '#2DBE6C',
+  greenDeep: '#0D5A34',
+  greenBright: '#4ADE80',
 
   trustee: '#60A5FA',
   trusteeLight: '#1E3A5F',
@@ -39,8 +43,8 @@ export const darkColors = {
   circleMid: '#C4B5FD',
 
   charcoal: '#F9FAFB',
-  mid: '#9CA3AF',
-  light: '#6B7280',
+  mid: '#93A39A',
+  light: '#5F6F66',
 
   border: '#263A30',
   background: '#0B1510',

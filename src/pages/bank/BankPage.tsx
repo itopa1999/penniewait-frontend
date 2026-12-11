@@ -37,6 +37,7 @@ import { PinChallengeType } from '../../types/enums/pinChallengeType'
 import { validateAccountNumber } from '../../utils/validation'
 
 const WHY_BANKS_SEEN_KEY = 'penniewait_bank_intro_seen'
+const MAX_BANK_ACCOUNTS = 5
 
 type SheetKey = 'whyBanks' | 'delete'
 
@@ -79,6 +80,8 @@ export default function BankPage() {
   const searchRef = useRef<HTMLDivElement>(null)
   const justSelectedRef = useRef(false)
   const knownAccountNamesRef = useRef<Record<string, string>>({})
+
+  const isAtLimit = savedBanks.length >= MAX_BANK_ACCOUNTS
 
   useEffect(() => {
     loadSavedBanks()
@@ -239,6 +242,13 @@ export default function BankPage() {
   }
 
   const handleSaveClick = () => {
+    if (isAtLimit) {
+      setError(
+        `You can only have up to ${MAX_BANK_ACCOUNTS} bank accounts. Remove one to add another.`
+      )
+      return
+    }
+
     if (!verifiedAccount) {
       setError('Please verify your account first')
       return
@@ -256,6 +266,12 @@ export default function BankPage() {
   const handlePinVerification = async (pin: string) => {
     if (!verifiedAccount) {
       throw new Error('Please verify your account first')
+    }
+
+    if (savedBanks.length >= MAX_BANK_ACCOUNTS) {
+      throw new Error(
+        `You can only have up to ${MAX_BANK_ACCOUNTS} bank accounts.`
+      )
     }
 
     const verifiedAccountNumber = verifiedAccount.accountNumber
@@ -461,6 +477,21 @@ export default function BankPage() {
               Bank Accounts
             </h1>
 
+            <span
+              className="rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums"
+              style={{
+                backgroundColor: isAtLimit
+                  ? isDark
+                    ? 'rgba(239, 68, 68, 0.15)'
+                    : 'rgba(239, 68, 68, 0.1)'
+                  : themeColors.greenLight,
+                color: isAtLimit ? themeColors.red : themeColors.green,
+              }}
+              aria-label={`${savedBanks.length} of ${MAX_BANK_ACCOUNTS} bank accounts used`}
+            >
+              {savedBanks.length}/{MAX_BANK_ACCOUNTS}
+            </span>
+
             <button
               type="button"
               onClick={() => sheet.open('whyBanks')}
@@ -479,8 +510,17 @@ export default function BankPage() {
           {!showAddBank && (
             <button
               type="button"
-              onClick={() => setShowAddBank(true)}
-              className="flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-1.5 text-[12px] sm:gap-2 sm:px-4 sm:py-2 sm:text-[13px] font-semibold transition-all hover:scale-105 active:scale-95"
+              onClick={() => {
+                if (isAtLimit) return
+                setShowAddBank(true)
+              }}
+              disabled={isAtLimit}
+              title={
+                isAtLimit
+                  ? `You've reached the ${MAX_BANK_ACCOUNTS}-account limit`
+                  : undefined
+              }
+              className="flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-1.5 text-[12px] sm:gap-2 sm:px-4 sm:py-2 sm:text-[13px] font-semibold transition-all hover:scale-105 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100"
               style={{
                 backgroundColor: themeColors.green,
                 color: '#FFFFFF',
@@ -492,6 +532,33 @@ export default function BankPage() {
           )}
         </div>
 
+        {isAtLimit && !showAddBank && (
+          <div
+            className="mb-4 flex items-start gap-2 rounded-[12px] border px-3 py-2.5"
+            style={{
+              backgroundColor: isDark
+                ? 'rgba(245, 158, 11, 0.1)'
+                : 'rgba(245, 158, 11, 0.05)',
+              borderColor: isDark
+                ? 'rgba(245, 158, 11, 0.3)'
+                : 'rgba(245, 158, 11, 0.2)',
+            }}
+          >
+            <AlertCircle
+              size={15}
+              className="mt-0.5 shrink-0"
+              style={{ color: '#F59E0B' }}
+            />
+            <p
+              className="text-[12px] leading-[1.5]"
+              style={{ color: themeColors.charcoal }}
+            >
+              You've reached the maximum of {MAX_BANK_ACCOUNTS} bank accounts.
+              Remove one to add another.
+            </p>
+          </div>
+        )}
+
         {showAddBank && (
           <div
             className="mb-6 rounded-[16px] border p-4"
@@ -501,12 +568,23 @@ export default function BankPage() {
             }}
           >
             <div className="mb-4 flex items-center justify-between">
-              <h2
-                className="text-[16px] font-bold"
-                style={{ color: themeColors.charcoal }}
-              >
-                Add New Bank Account
-              </h2>
+              <div className="flex items-center gap-2">
+                <h2
+                  className="text-[16px] font-bold"
+                  style={{ color: themeColors.charcoal }}
+                >
+                  Add New Bank Account
+                </h2>
+                <span
+                  className="rounded-full px-2 py-0.5 text-[10px] font-bold tabular-nums"
+                  style={{
+                    backgroundColor: themeColors.greenLight,
+                    color: themeColors.green,
+                  }}
+                >
+                  {savedBanks.length}/{MAX_BANK_ACCOUNTS}
+                </span>
+              </div>
               <button
                 type="button"
                 onClick={() => {
@@ -1006,7 +1084,7 @@ export default function BankPage() {
                 <p className="mt-0.5 text-[12px] leading-[1.55]">
                   When a wallet hits its scheduled release, the money is
                   sent directly to the bank account you add here. That's the
-                  whole point of PENNIEWAIT — you decide <em>when</em> money becomes
+                  whole point of PENNIEWAIT, you decide <em>when</em> money becomes
                   available, and it lands in your bank.
                 </p>
               </div>
@@ -1034,7 +1112,7 @@ export default function BankPage() {
                 <p className="mt-0.5 text-[12px] leading-[1.55]">
                   Every account is verified through your bank's official
                   service before it can be used. Add your own, or someone
-                  else's — whoever you want your releases to land with.
+                  else's, whoever you want your releases to land with.
                 </p>
               </div>
             </div>
@@ -1068,8 +1146,8 @@ export default function BankPage() {
           </div>
 
           <p className="mt-4 text-[12px] leading-[1.55] italic">
-            You can add, remove, or change your bank account anytime from
-            this page.
+            You can add up to {MAX_BANK_ACCOUNTS} bank accounts, and add,
+            remove, or change them anytime from this page.
           </p>
         </div>
       </BottomSheet>
@@ -1180,7 +1258,7 @@ export default function BankPage() {
               style={{ color: '#F59E0B' }}
             />
             <p className="text-[12px] leading-[1.55]" style={{ color: themeColors.charcoal }}>
-              You'll be asked to enter your transaction PIN next to confirm this remov.
+              You'll be asked to enter your transaction PIN next to confirm this removal.
             </p>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import { Cookie } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { useTheme } from '../../hooks/useTheme'
 import { useCookieConsent } from '../../hooks/useCookieConsent'
 import { colors, darkColors } from '../../styles/tokens'
@@ -42,8 +43,12 @@ export default function CookieBanner() {
           className="flex-1 pt-1 text-[12px] leading-[1.5]"
           style={{ color: themeColors.mid }}
         >
-          PennieWait uses cookies to keep you signed in and improve the app. By
-          continuing you accept our Cookie Policy.
+          PennieWait uses cookies to keep you signed in and improve the app.
+          Read our{' '}
+          <Link to="/legal/cookies" className="font-semibold underline">
+            Cookie Policy
+          </Link>
+          .
         </p>
 
         <button

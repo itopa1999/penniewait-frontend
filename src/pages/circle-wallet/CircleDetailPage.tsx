@@ -2129,7 +2129,7 @@ export default function CircleDetailPage() {
                       className="flex items-center gap-1.5 text-[12px] font-semibold"
                       style={{ color: themeColors.circle }}
                     >
-                      <Sparkles size={12} /> You're next — get ready!
+                      <Sparkles size={12} /> You're next  get ready!
                     </p>
                   ) : myMembership.payoutReceivedAt ? (
                     <p

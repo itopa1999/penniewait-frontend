@@ -111,7 +111,7 @@ export default function FeedbackPage() {
   }
 
   /* -------------------------------------------------------------- */
-  /*  Success state — matches PIN setup success screen              */
+  /*  Success state  matches PIN setup success screen              */
   /* -------------------------------------------------------------- */
 
   if (submitted) {
@@ -447,7 +447,7 @@ export default function FeedbackPage() {
 
           <div className="mt-2 flex items-center justify-between">
             <span className="text-[11px]" style={{ color: themeColors.mid }}>
-              Optional — but very helpful
+              Optional  but very helpful
             </span>
 
             <span

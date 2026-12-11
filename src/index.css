@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;0,9..40,500&display=swap');
 @import 'tailwindcss';
 
@@ -7,9 +7,11 @@
    ========================================================= */
 
 :root {
-  --color-penniewait-green: #176B45;
-  --color-penniewait-green-light: #E8F4ED;
-  --color-penniewait-green-mid: #20885A;
+  --color-penniewait-green: #0E7A41;
+  --color-penniewait-green-light: #E2F5E9;
+  --color-penniewait-green-mid: #16A34A;
+  --color-penniewait-green-deep: #0A5C33;
+  --color-penniewait-green-bright: #22C55E;
 
    /* Trustee — blue */
   --color-penniewait-trustee: #3B82F6;
@@ -21,12 +23,12 @@
   --color-penniewait-circle-light: #F5F3FF;
   --color-penniewait-circle-mid: #A78BFA;
 
-  --color-penniewait-charcoal: #111827;
-  --color-penniewait-mid: #6B7280;
-  --color-penniewait-light: #9CA3AF;
+  --color-penniewait-charcoal: #0F1D16;
+  --color-penniewait-mid: #5F6F66;
+  --color-penniewait-light: #93A39A;
 
-  --color-penniewait-border: #E4EBE6;
-  --color-penniewait-background: #F3F7F4;
+  --color-penniewait-border: #E0EEE4;
+  --color-penniewait-background: #EDF7F0;
   --color-penniewait-card: #FFFFFF;
 
   --color-penniewait-warning: #DC6803;
@@ -45,9 +47,11 @@
 html.dark {
   color-scheme: dark;
 
-  --color-penniewait-green: #55D994;
+  --color-penniewait-green: #4ADE80;
   --color-penniewait-green-light: #153B2B;
-  --color-penniewait-green-mid: #38B977;
+  --color-penniewait-green-mid: #2DBE6C;
+  --color-penniewait-green-deep: #0D5A34;
+  --color-penniewait-green-bright: #4ADE80;
 
   /* Trustee — brighter in dark */
   --color-penniewait-trustee: #60A5FA;
@@ -60,8 +64,8 @@ html.dark {
   --color-penniewait-circle-mid: #C4B5FD;
 
   --color-penniewait-charcoal: #F9FAFB;
-  --color-penniewait-mid: #9CA3AF;
-  --color-penniewait-light: #6B7280;
+  --color-penniewait-mid: #93A39A;
+  --color-penniewait-light: #5F6F66;
 
   --color-penniewait-border: #263A30;
   --color-penniewait-background: #0B1510;
@@ -95,10 +99,10 @@ body,
 input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]):not(.bg-transparent):not(.border-0):not([maxlength="1"]),
 textarea:not(.bg-transparent):not(.border-0),
 select:not(.bg-transparent):not(.border-0) {
-  min-height: 48px;
+  min-height: 52px;
   padding: 12px 16px;
-  border: 1px solid var(--color-penniewait-border);
-  border-radius: 12px;
+  border: 1.5px solid var(--color-penniewait-border);
+  border-radius: 16px;
   background-color: var(--color-penniewait-background);
   color: var(--color-penniewait-charcoal);
   font-family: inherit;
@@ -145,7 +149,7 @@ select:not(.bg-transparent):not(.border-0)[aria-invalid="true"] {
 ):focus-visible {
   outline: none;
   border-color: var(--color-penniewait-green);
-  box-shadow: none;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-penniewait-green) 14%, transparent);
 }
 
 /*
@@ -177,7 +181,11 @@ html {
 }
 
 body {
-  font-family: 'DM Sans', system-ui, sans-serif;
+  background-image: radial-gradient(120% 60% at 100% 0%, color-mix(in srgb, var(--color-penniewait-green-bright) 14%, transparent) 0%, transparent 60%);
+  background-repeat: no-repeat;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.005em;
+  -webkit-font-smoothing: antialiased;
 
   background-color: var(--color-penniewait-background);
   color: var(--color-penniewait-charcoal);
@@ -189,7 +197,7 @@ body {
 
 .app-shell {
   height: 100%;
-  box-shadow: 0 18px 60px rgba(16, 48, 32, 0.06);
+  box-shadow: 0 24px 64px rgba(10, 60, 36, 0.08);
 }
 
 @media (min-width: 640px) {
@@ -197,7 +205,7 @@ body {
     height: calc(100dvh - 48px);
     margin-block: 24px;
     overflow: hidden;
-    border-radius: 24px;
+    border-radius: 32px;
   }
 }
 
@@ -251,9 +259,10 @@ label {
 }
 
 .amount {
-  font-family: 'DM Mono', 'Courier New', monospace;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
   font-feature-settings: 'tnum';
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 /* =========================================================
@@ -391,7 +400,7 @@ label {
   margin: 24px auto 0;
   padding: 0 16px;
 
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
 
   font-size: clamp(0.9rem, 2.2vw, 1.05rem);
   font-weight: 500;
@@ -455,4 +464,16 @@ label {
     opacity: 1;
     transform: none;
   }
+}
+
+
+/* =========================================================
+   FOCUS (keyboard)
+   ========================================================= */
+
+button:focus-visible,
+a[href]:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--color-penniewait-green);
+  outline-offset: 2px;
 }

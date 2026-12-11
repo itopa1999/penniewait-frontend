@@ -192,7 +192,7 @@ export default function WalletTypePicker() {
                   </div>
                   <p className="mt-1.5 text-[12.5px] leading-[1.55]" style={{ color: themeColors.mid }}>
                     Set an amount and a release schedule. Money becomes available on your
-                    chosen dates — no approval needed.
+                    chosen dates  no approval needed.
                   </p>
                   <p className="mt-2.5 text-[11px] leading-[1.5]" style={{ color: themeColors.light }}>
                     <span style={{ color: themeColors.charcoal, fontWeight: 600 }}>Good for:</span>{' '}
@@ -276,7 +276,7 @@ export default function WalletTypePicker() {
                   </div>
                   <p className="mt-1.5 text-[12.5px] leading-[1.55]" style={{ color: themeColors.mid }}>
                     Pool money with people you trust. Each round, one member takes the full
-                    pot — rotates until everyone has received.
+                    pot  rotates until everyone has received.
                   </p>
                   <p className="mt-2.5 text-[11px] leading-[1.5]" style={{ color: themeColors.light }}>
                     <span style={{ color: themeColors.charcoal, fontWeight: 600 }}>Good for:</span>{' '}

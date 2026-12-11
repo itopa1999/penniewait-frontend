@@ -130,7 +130,7 @@ const buildCarouselItems = (c: ThemeColors): CarouselItem[] => [
     icon: Users,
     title: 'Or save together in a circle',
     description:
-      'Pool money with people you trust — each round, one member takes the pot.',
+      'Pool money with people you trust  each round, one member takes the pot.',
     color: c.circle,
   },
 ]
@@ -155,7 +155,7 @@ const buildStarterTemplates = (c: ThemeColors): StarterTemplate[] => [
   {
     name: 'Weekly Ajo Circle',
     description:
-      'Rotate savings with friends — one member takes the pot each round.',
+      'Rotate savings with friends  one member takes the pot each round.',
     tag: 'Circle',
     accent: c.circle,
     icon: Users,
@@ -190,7 +190,7 @@ const buildTourSteps = (c: ThemeColors): TourStep[] => [
     iconColor: c.warning,
     title: 'Your Wallets',
     body:
-      'Scheduled wallets release money on a schedule you set. Trustee wallets need approval from someone you trust before any money moves. Circle wallets are shared group savings — one member takes the pot each round.',
+      'Scheduled wallets release money on a schedule you set. Trustee wallets need approval from someone you trust before any money moves. Circle wallets are shared group savings  one member takes the pot each round.',
   },
   {
     icon: Banknote,
@@ -609,7 +609,7 @@ export default function Dashboard() {
     navigate('/dashboard/create-wallet/circle')
   }
 
-  // Quick access — theme-aware, in-component (has handler access)
+  // Quick access  theme-aware, in-component (has handler access)
   const quickAccessItems = [
     {
       icon: User,
@@ -1126,7 +1126,7 @@ export default function Dashboard() {
             </div>
           </section>
 
-          {/* ─── 2. TEMPLATES (single row, 3 cards — one per type) ─── */}
+          {/* ─── 2. TEMPLATES (single row, 3 cards  one per type) ─── */}
           <section className="mt-6">
             <div className="mb-3 flex items-center justify-between">
               <div>
@@ -1299,7 +1299,7 @@ export default function Dashboard() {
                   className="mt-1 text-[12px]"
                   style={{ color: themeColors.mid }}
                 >
-                  Scheduled or trustee — you choose how it moves
+                  Scheduled or trustee  you choose how it moves
                 </p>
               </div>
             </section>
@@ -1319,7 +1319,7 @@ export default function Dashboard() {
                   className="mt-0.5 text-[11px]"
                   style={{ color: themeColors.mid }}
                 >
-                  Save together — one member gets the pot each round
+                  Save together  one member gets the pot each round
                 </p>
               </div>
               {circleWallets.length > 0 && (
@@ -1767,7 +1767,7 @@ export default function Dashboard() {
                         "'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif",
                     }}
                   >
-                    {activeBar ? formatCurrency(activeBar.value) : '—'}
+                    {activeBar ? formatCurrency(activeBar.value) : ''}
                   </span>
                 </div>
 

@@ -158,7 +158,7 @@ export default function SettingsPage() {
   const initial = fullName.charAt(0).toUpperCase()
   const showProfilePicture = Boolean(profilePicture) && !imageFailed
 
-  // ✅ NEW: full-bleed group renderer — no horizontal padding on the button itself.
+  // ✅ NEW: full-bleed group renderer  no horizontal padding on the button itself.
   // We use an inner div with px-4 to keep the text indented, so the
   // button fills 100% width and its hover/click area touches the edges.
   const renderGroup = (items: SettingsItem[]) => (

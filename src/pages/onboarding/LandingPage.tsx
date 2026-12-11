@@ -135,7 +135,7 @@ const walletTypes = [
 ]
 
 /**
- * Simple visual demos — no product logic, just a 3-step story
+ * Simple visual demos  no product logic, just a 3-step story
  * for each wallet type.
  */
 const walletTypeDemos = {
@@ -197,7 +197,7 @@ type WalletTypeKey = keyof typeof walletTypeDemos
 const trustBadges = [
   { icon: ShieldCheck, label: 'OTP-secured access' },
   { icon: Landmark, label: 'Bank-grade custody' },
-  { icon: Globe, label: 'No download — works in your browser' },
+  { icon: Globe, label: 'No download  works in your browser' },
 ]
 
 const tractionStats = [
@@ -225,7 +225,7 @@ const audiences = [
   {
     icon: Store,
     title: 'Small business owners',
-    copy: 'Ring-fence money for rent, stock, and tax — so it is still there when the bill is due.',
+    copy: 'Ring-fence money for rent, stock, and tax  so it is still there when the bill is due.',
   },
 ]
 
@@ -308,11 +308,11 @@ const securityItems = [
 const faqs = [
   {
     q: 'Is PENNIEWAIT a bank?',
-    a: 'No. PENNIEWAIT is a controlled-access wallet product that works with bank-linked funding providers. Money is held with our payment partners under bank-grade custody — PENNIEWAIT is not a bank itself.',
+    a: 'No. PENNIEWAIT is a controlled-access wallet product that works with bank-linked funding providers. Money is held with our payment partners under bank-grade custody  PENNIEWAIT is not a bank itself.',
   },
   {
     q: 'Do I have to download an app?',
-    a: 'No. PENNIEWAIT is a web app. Sign in from any modern browser on your phone, tablet, or desktop — no app store, no install, no updates to manage.',
+    a: 'No. PENNIEWAIT is a web app. Sign in from any modern browser on your phone, tablet, or desktop  no app store, no install, no updates to manage.',
   },
   {
     q: 'How do I fund my PENNIEWAIT account?',
@@ -320,11 +320,11 @@ const faqs = [
   },
   {
     q: 'Can I withdraw before the release is due?',
-    a: 'Locked funds stay locked until a release is due — that is the whole point. Where the rules allow, you can pause, resume, break, or restart a wallet, and each operation has clear, visible consequences.',
+    a: 'Locked funds stay locked until a release is due  that is the whole point. Where the rules allow, you can pause, resume, break, or restart a wallet, and each operation has clear, visible consequences.',
   },
   {
     q: 'What happens if a release fails?',
-    a: 'Failed releases are retried a bounded number of times and every attempt is visible. Unwithdrawn amounts are kept as unused — never discarded — so nothing gets lost between windows.',
+    a: 'Failed releases are retried a bounded number of times and every attempt is visible. Unwithdrawn amounts are kept as unused  never discarded  so nothing gets lost between windows.',
   },
   {
     q: 'Is my money safe?',
@@ -332,7 +332,7 @@ const faqs = [
   },
   {
     q: 'Can I set my own rules?',
-    a: 'Yes. You choose the target, the release amount, and the schedule — once, daily, weekly, monthly, quarterly, yearly, or a custom interval — and you can preview the full schedule before you commit.',
+    a: 'Yes. You choose the target, the release amount, and the schedule  once, daily, weekly, monthly, quarterly, yearly, or a custom interval  and you can preview the full schedule before you commit.',
   },
   {
     q: 'What is a Trustee Wallet?',
@@ -340,7 +340,7 @@ const faqs = [
   },
   {
     q: 'What is a Circle / AJo?',
-    a: 'A Circle (or AJo) is a multi-member contribution pool. A moderator defines the contribution rules, cycle frequency, and payout rotation, and authorized members contribute and receive payouts according to that rotation. A Circle is not simply another name for a shared wallet — contribution ownership, custody, and payout authority are explicitly defined.',
+    a: 'A Circle (or AJo) is a multi-member contribution pool. A moderator defines the contribution rules, cycle frequency, and payout rotation, and authorized members contribute and receive payouts according to that rotation. A Circle is not simply another name for a shared wallet  contribution ownership, custody, and payout authority are explicitly defined.',
   },
   {
     q: 'What if I want to stop or change a wallet?',
@@ -349,7 +349,7 @@ const faqs = [
 ]
 
 /* ------------------------------------------------------------------ */
-/*  Contact methods — replace with your real support channels          */
+/*  Contact methods  replace with your real support channels          */
 /* ------------------------------------------------------------------ */
 
 const contactMethods = [
@@ -381,7 +381,7 @@ const workflowSteps = [
     id: 'goal',
     step: '01',
     title: 'Fund and create a wallet',
-    copy: 'Fund your main account, then create a wallet around a goal. Set a target, a release amount, a schedule, and a payout destination — and preview the schedule before you commit.',
+    copy: 'Fund your main account, then create a wallet around a goal. Set a target, a release amount, a schedule, and a payout destination  and preview the schedule before you commit.',
     icon: Target,
     preview: {
       heading: 'New wallet',
@@ -400,7 +400,7 @@ const workflowSteps = [
     id: 'rule',
     step: '02',
     title: 'Set your release rule',
-    copy: 'Choose how much is unlocked and how often — once, daily, weekly, monthly, quarterly, yearly, or a custom interval. PENNIEWAIT reserves the target from your main balance.',
+    copy: 'Choose how much is unlocked and how often  once, daily, weekly, monthly, quarterly, yearly, or a custom interval. PENNIEWAIT reserves the target from your main balance.',
     icon: CalendarDays,
     preview: {
       heading: 'Release rule',
@@ -419,7 +419,7 @@ const workflowSteps = [
     id: 'execute',
     step: '03',
     title: 'PENNIEWAIT runs it in the background',
-    copy: 'Our background service processes each release when it is due — even when the app is closed. Unused amounts are kept as unused, not discarded, until the next release window.',
+    copy: 'Our background service processes each release when it is due  even when the app is closed. Unused amounts are kept as unused, not discarded, until the next release window.',
     icon: Activity,
     preview: {
       heading: 'Wallet activity',
@@ -447,7 +447,7 @@ const testimonials = [
   },
   {
     quote:
-      'I set the rule once and it just handles the discipline. Paused it when I travelled, resumed it when I got back — no drama.',
+      'I set the rule once and it just handles the discipline. Paused it when I travelled, resumed it when I got back  no drama.',
     name: 'Tunde A.',
     role: 'Software Engineer',
     initials: 'TA',
@@ -464,7 +464,7 @@ const testimonials = [
 ]
 
 /**
- * Footer columns — 3 balanced columns.
+ * Footer columns  3 balanced columns.
  * Product · Company · Legal (Resources collapsed into Product/Company).
  */
 const footerColumns = [
@@ -473,8 +473,7 @@ const footerColumns = [
     links: [
       { label: 'Wallet types', to: '#wallet-types' },
       { label: 'How it works', to: '/how-it-works' },
-      { label: 'Wallets', to: '/dashboard' },
-      { label: 'Go to app', to: '/welcome' },
+      { label: 'Wallet', to: '/wallet' },
     ],
   },
   {
@@ -487,10 +486,8 @@ const footerColumns = [
   {
     title: 'Legal',
     links: [
-      { label: 'Terms', to: '/legal/terms' },
-      { label: 'Privacy', to: '/legal/privacy' },
-      { label: 'Cookies', to: '/legal/privacy' },
-      { label: 'Licences', to: '/legal/terms' },
+      { label: 'Terms & Privacy', to: '/legal' },
+      { label: 'Cookies', to: '/legal/cookies' },
     ],
   },
 ]
@@ -644,7 +641,7 @@ export default function LandingPage() {
     setRedirectLeft(REDIRECT_SECONDS)
   }
 
-  const handleNav = (to: string, label: string = '') => {
+  const handleNav = (to: string) => {
     if (to.startsWith('#')) {
       const el = document.querySelector(to)
       if (el) {
@@ -656,7 +653,7 @@ export default function LandingPage() {
       window.scrollTo({ top: 0, behavior: 'smooth' })
       return
     }
-    goTo(to, label || to)
+    navigate(to)
   }
 
   const cancelRedirect = () => {
@@ -871,7 +868,7 @@ export default function LandingPage() {
                 type="button"
                 onClick={() => {
                   setIsMenuOpen(false)
-                  handleNav('#contact', 'Contact')
+                  handleNav('#contact')
                 }}
                 className="rounded-xl px-3 py-3 text-left text-sm font-medium"
                 style={{ color: themeColors.charcoal }}
@@ -923,7 +920,7 @@ export default function LandingPage() {
               style={{ color: themeColors.mid }}
             >
               Put money aside in a PENNIEWAIT wallet, set your release rules and
-              schedule, and PENNIEWAIT makes it available when it is due — to the
+              schedule, and PENNIEWAIT makes it available when it is due  to the
               destination you selected, including your linked bank account.
             </p>
 
@@ -1174,14 +1171,14 @@ export default function LandingPage() {
                       className="text-[11px] font-medium"
                       style={{ color: themeColors.green }}
                     >
-                      Automation on — follows your refill rule
+                      Automation on  follows your refill rule
                     </span>
                   </div>
                 )}
               </div>
             </div>
 
-            {/* Floating pills — desktop only */}
+            {/* Floating pills  desktop only */}
             <div
               className="absolute -left-4 top-24 hidden items-center gap-2.5 rounded-2xl border px-4 py-3 sm:flex lg:-left-10"
               style={{
@@ -1393,7 +1390,7 @@ export default function LandingPage() {
                 style={{ color: themeColors.mid }}
               >
                 PENNIEWAIT is a web app. Open it in your phone, tablet, or desktop
-                browser — no install, no updates, nothing to keep track of.
+                browser  no install, no updates, nothing to keep track of.
               </p>
             </div>
             <button
@@ -1667,7 +1664,7 @@ export default function LandingPage() {
               style={{ color: themeColors.mid }}
             >
               Five small things PENNIEWAIT does so the money you set aside stays
-              available when — and only when — it needs to be.
+              available when  and only when  it needs to be.
             </p>
           </div>
 
@@ -1936,7 +1933,7 @@ export default function LandingPage() {
               style={{ color: themeColors.mid }}
             >
               PENNIEWAIT is built so that access, payments, and balance changes are
-              verified at every step — not just at sign-in.
+              verified at every step not just at sign-in.
             </p>
           </div>
 
@@ -1989,7 +1986,7 @@ export default function LandingPage() {
             </span>
             <div className="min-w-0">
               <p className="text-sm font-semibold sm:text-base">
-                We store only what we need — and never in plaintext.
+                We store only what we need nd never in plaintext.
               </p>
               <p
                 className="mt-1 text-xs leading-6 sm:text-sm"
@@ -2192,7 +2189,7 @@ export default function LandingPage() {
                   className="text-xs font-semibold sm:text-sm"
                   style={{ color: themeColors.green }}
                 >
-                  PENNIEWAIT handles this automatically — no manual steps.
+                  PENNIEWAIT handles this automatically  no manual steps.
                 </p>
               </div>
             </div>
@@ -2311,7 +2308,7 @@ export default function LandingPage() {
               className="mt-4 text-base leading-7"
               style={{ color: themeColors.mid }}
             >
-              Short, honest answers — no small print, no surprises.
+              Short, honest answers o small print, no surprises.
             </p>
           </div>
 
@@ -2456,7 +2453,7 @@ export default function LandingPage() {
             </div>
             <button
               type="button"
-              onClick={() => handleNav('#faq', 'FAQ')}
+              onClick={() => handleNav('#faq')}
               className="group inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-xs font-semibold transition-colors sm:text-sm"
               style={{
                 borderColor: hairlineStrong,
@@ -2581,7 +2578,7 @@ export default function LandingPage() {
                       <li key={link.label}>
                         <button
                           type="button"
-                          onClick={() => handleNav(link.to, link.label)}
+                          onClick={() => handleNav(link.to)}
                           className="text-sm transition-opacity hover:opacity-70"
                           style={{ color: themeColors.mid }}
                         >
@@ -2731,7 +2728,7 @@ export default function LandingPage() {
               className="mt-4 text-sm leading-6"
               style={{ color: themeColors.mid }}
             >
-              You are about to be redirected to PENNIEWAIT&rsquo;s main app — the
+              You are about to be redirected to PENNIEWAIT&rsquo;s main app  the
               web app where you sign in and manage your wallets. No download
               needed; it opens right in your browser.
             </p>

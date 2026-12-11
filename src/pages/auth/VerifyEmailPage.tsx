@@ -103,7 +103,7 @@ export default function VerifyEmailPage() {
         onboardingStage: data.currentStageValue,
       })
 
-      // 2. Clear the registration handoff — no longer needed
+      // 2. Clear the registration handoff  no longer needed
       sessionStorage.removeItem('registration_handoff')
 
       // 3. Route using the stage the backend told us to go to next

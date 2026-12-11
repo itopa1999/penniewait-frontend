@@ -1404,7 +1404,7 @@ export default function WithdrawalPage() {
             <InfoRow
               icon={Clock}
               title="Scheduled"
-              desc="Released on its own schedule — shows up here automatically."
+              desc="Released on its own schedule  shows up here automatically."
               themeColors={themeColors}
               isDark={isDark}
             />
