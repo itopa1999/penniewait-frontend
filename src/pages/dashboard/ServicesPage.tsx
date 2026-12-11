@@ -64,7 +64,7 @@ const SERVICE_SECTIONS: ServiceSection[] = [
       {
         icon: Users,
         label: 'Savings Circle',
-        description: 'Save together — one member takes the pot',
+        description: 'Save together  one member takes the pot',
         path: '/dashboard/create-wallet/circle',
         color: '#8B5CF6',
       },

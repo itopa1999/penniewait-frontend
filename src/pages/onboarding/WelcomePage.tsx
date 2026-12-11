@@ -205,7 +205,7 @@ export default function WelcomePage() {
               </div>
             </div>
 
-            {/* Feature 4 — Templates */}
+            {/* Feature 4 Templates */}
             <div className="flex items-start gap-3">
               <div
                 className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
@@ -232,7 +232,7 @@ export default function WelcomePage() {
               </div>
             </div>
 
-            {/* Feature 5 — Automation */}
+            {/* Feature 5  Automation */}
             <div className="flex items-start gap-3">
               <div
                 className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
@@ -433,14 +433,14 @@ export default function WelcomePage() {
                 className="text-[11px] font-medium"
                 style={{ color: themeColors.green }}
               >
-                Automation on — follows your refill rule
+                Automation on  follows your refill rule
               </span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Actions — smooth-scrolled into view on mount */}
+      {/* Actions  smooth-scrolled into view on mount */}
       <div
         ref={actionsRef}
         className="flex flex-col gap-3 pb-8"

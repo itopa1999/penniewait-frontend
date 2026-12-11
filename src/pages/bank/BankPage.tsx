@@ -1084,7 +1084,7 @@ export default function BankPage() {
                 <p className="mt-0.5 text-[12px] leading-[1.55]">
                   When a wallet hits its scheduled release, the money is
                   sent directly to the bank account you add here. That's the
-                  whole point of PENNIEWAIT — you decide <em>when</em> money becomes
+                  whole point of PENNIEWAIT, you decide <em>when</em> money becomes
                   available, and it lands in your bank.
                 </p>
               </div>
@@ -1112,7 +1112,7 @@ export default function BankPage() {
                 <p className="mt-0.5 text-[12px] leading-[1.55]">
                   Every account is verified through your bank's official
                   service before it can be used. Add your own, or someone
-                  else's — whoever you want your releases to land with.
+                  else's, whoever you want your releases to land with.
                 </p>
               </div>
             </div>

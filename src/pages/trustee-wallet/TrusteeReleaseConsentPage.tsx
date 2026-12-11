@@ -228,7 +228,7 @@ export default function TrusteeReleaseConsentPage() {
     )
   }
 
-  /* ─── Ready — show request details + approve/reject ─── */
+  /* ─── Ready  show request details + approve/reject ─── */
   if (!data) return null
 
   const isSubmitting = state === 'submitting'
@@ -490,7 +490,7 @@ export default function TrusteeReleaseConsentPage() {
               <textarea
                 value={rejectReason}
                 onChange={(e) => setRejectReason(e.target.value)}
-                placeholder="Optional — help the owner understand"
+                placeholder="Optional  help the owner understand"
                 rows={3}
                 maxLength={500}
                 className="w-full resize-none rounded-[10px] border px-3 py-2 text-[13px] outline-none"

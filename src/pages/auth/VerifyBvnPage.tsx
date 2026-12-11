@@ -165,7 +165,7 @@ export default function VerifyBvnPage() {
         JSON.stringify(handoff),
       )
 
-      // Fast path — also pass via router state.
+      // Fast path  also pass via router state.
       navigate('/auth/verify-email', { state: handoff })
     } catch (err) {
       setSubmitError(

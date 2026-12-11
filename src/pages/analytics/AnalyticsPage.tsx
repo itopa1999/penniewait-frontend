@@ -41,11 +41,11 @@ const INFO_CONTENT: Record<InfoKey, { title: string; body: string }> = {
   },
   released: {
     title: 'Money Released',
-    body: 'The total amount that has been released from your wallets this month — either into your main balance or sent to your linked bank account.',
+    body: 'The total amount that has been released from your wallets this month  either into your main balance or sent to your linked bank account.',
   },
   spent: {
     title: 'Money Spent',
-    body: 'The total amount that has actually left your account this month — transfers, withdrawals, and payments combined.',
+    body: 'The total amount that has actually left your account this month  transfers, withdrawals, and payments combined.',
   },
   remaining: {
     title: 'Remaining Balance',
@@ -368,7 +368,7 @@ export default function AnalyticsPage() {
           </button>
         </div>
 
-        {/* ─── AI Insight — primary ───────────────────── */}
+        {/* ─── AI Insight  primary ───────────────────── */}
         <PrimaryInsightCard
           insight={analytics.insight}
           themeColors={themeColors}
@@ -377,7 +377,7 @@ export default function AnalyticsPage() {
 
         {/* ─── Hero Metric Row (TABS) ────────────────────────── */}
         <div className="mt-4 space-y-3">
-          {/* Protection rate — the loudest number (Always visible) */}
+          {/* Protection rate  the loudest number (Always visible) */}
           <div
             className="overflow-hidden rounded-[18px] border p-5"
             style={{

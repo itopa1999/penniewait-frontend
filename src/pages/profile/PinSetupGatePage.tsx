@@ -773,7 +773,7 @@ export default function PinSetupGatePage() {
             <p className="text-[13px] leading-[1.65]">
               A PIN is a <strong>6-digit code</strong> that only you know.
               It's your extra layer of security on top of your login
-              password — a second lock on your money.
+              password  a second lock on your money.
             </p>
 
             <div className="mt-4 space-y-3">
@@ -798,7 +798,7 @@ export default function PinSetupGatePage() {
                   </p>
                   <p className="mt-0.5 text-[12px] leading-[1.55]">
                     Releasing funds, linking a bank account, changing your
-                    PIN — anything important requires your PIN.
+                    PIN  anything important requires your PIN.
                   </p>
                 </div>
               </div>
@@ -850,7 +850,7 @@ export default function PinSetupGatePage() {
                   </p>
                   <p className="mt-0.5 text-[12px] leading-[1.55]">
                     Not even PENNIEWAIT staff will ever ask for your PIN. Keep it
-                    private — always.
+                    private  always.
                   </p>
                 </div>
               </div>

@@ -517,7 +517,7 @@ export default function TrusteesPage() {
           </section>
         )}
 
-        {/* Add another trustee — bottom dashed button */}
+        {/* Add another trustee  bottom dashed button */}
         {trustees.length > 0 && (
           <button
             type="button"
@@ -555,7 +555,7 @@ export default function TrusteesPage() {
             style={{ color: themeColors.mid }}
           >
             A trustee is someone who approves releases from your trustee
-            wallets. They never get direct access to your money — they only
+            wallets. They never get direct access to your money  they only
             approve or reject requests you send them.
           </p>
         </div>
@@ -615,7 +615,7 @@ export default function TrusteesPage() {
         <div style={{ color: themeColors.mid }}>
           <p className="mb-4 text-[13px] leading-[1.6]">
             We'll send an email with a link to accept. They don't need a PENNIEWAIT
-            account — just a valid email address.
+            account  just a valid email address.
           </p>
 
           <div className="mb-3">

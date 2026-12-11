@@ -57,7 +57,7 @@ const SCHEDULE_INFO: Record<
   once: {
     title: 'Once',
     body:
-      'A single release at a specific date and time. Use this for one-off needs — like paying rent, settling a bill, or sending money to your bank on a chosen day.',
+      'A single release at a specific date and time. Use this for one-off needs  like paying rent, settling a bill, or sending money to your bank on a chosen day.',
   },
   hourly: {
     title: 'Hourly',
@@ -92,7 +92,7 @@ const SCHEDULE_INFO: Record<
   custom: {
     title: 'Custom',
     body:
-      'Choose your own interval in days. Money is released every N days — for example, every 3 days, every 10 days, or every 21 days. Perfect for flexible schedules that don\'t match a standard pattern.',
+      'Choose your own interval in days. Money is released every N days  for example, every 3 days, every 10 days, or every 21 days. Perfect for flexible schedules that don\'t match a standard pattern.',
   },
 }
 
@@ -510,7 +510,7 @@ export default function SchedulePreview() {
               </div>
             </div>
 
-            {/* Row 2: Schedule Type — with ⓘ badges */}
+            {/* Row 2: Schedule Type  with ⓘ badges */}
             <div className="mb-4">
               <label
                 className="mb-1.5 block text-[13px] font-medium"
@@ -565,7 +565,7 @@ export default function SchedulePreview() {
                         </span>
                       </button>
 
-                      {/* ⓘ Info badge — top-right corner */}
+                      {/* ⓘ Info badge  top-right corner */}
                       <button
                         type="button"
                         onClick={(e) => {

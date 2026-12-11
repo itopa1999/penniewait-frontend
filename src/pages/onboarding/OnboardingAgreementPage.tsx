@@ -291,7 +291,7 @@ function AgreementContent() {
           ))}
         </div>
 
-        {/* Checkbox — sits inside the scroll area, so reaching it means
+        {/* Checkbox  sits inside the scroll area, so reaching it means
             the user has scrolled through the document. */}
         <div className="mt-8 mb-4">
           <div className="flex items-start gap-3">

@@ -53,7 +53,7 @@ const NOTIFICATION_PREFERENCES: NotificationPreference[] = [
   {
     key: 'release',
     label: 'Release notifications',
-    description: 'Know the moment money leaves a wallet — or lands in your bank.',
+    description: 'Know the moment money leaves a wallet  or lands in your bank.',
     icon: Banknote,
     accent: '#4ADE80',
   },
@@ -467,7 +467,7 @@ export default function ProfilePage() {
             style={{ color: themeColors.light }}
           >
             <Calendar size={14} />
-            Member since {memberSince ? formatLongDate(memberSince) : '—'}
+            Member since {memberSince ? formatLongDate(memberSince) : ''}
           </div>
 
           {/* Single source of truth for: pending/rejected banner, request CTA, or request form */}

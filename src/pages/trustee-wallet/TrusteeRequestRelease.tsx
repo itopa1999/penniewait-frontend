@@ -68,7 +68,7 @@ export default function TrusteeRequestRelease() {
 
   const [errors, setErrors] = useState<{ amount?: string }>({})
 
-  /* ─── Derived — prefer route state for instant paint, fall back to fetched ─── */
+  /* ─── Derived  prefer route state for instant paint, fall back to fetched ─── */
 
   const walletName = walletDetail?.name ?? routeState?.walletName ?? ''
   const lockedAmount =
@@ -87,7 +87,7 @@ export default function TrusteeRequestRelease() {
   const trusteeDisplayName =
     trusteeName && trusteeName.trim().length > 0
       ? trusteeName
-      : trusteeEmail.split('@')[0] || '—'
+      : trusteeEmail.split('@')[0] || ''
 
   /* ─── Fetch bank + wallet detail (in parallel) ─── */
 

@@ -110,7 +110,7 @@ function TermsContent() {
         return
       }
 
-      // Final legal doc — applyStageFromResponse detects Completed and navigates to /dashboard
+      // Final legal doc  applyStageFromResponse detects Completed and navigates to /dashboard
       applyStageFromResponse(res.data)
     } catch {
       setAcceptError('Something went wrong. Please try again.')

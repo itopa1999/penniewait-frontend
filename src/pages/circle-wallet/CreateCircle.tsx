@@ -252,13 +252,13 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     icon: LayoutGrid,
     title: 'Choose a Category',
     body:
-      'Pick the category that best fits this circle — Rent, Family, Education, Business, and more. Categories help you see where your money is going and personalize your dashboard.',
+      'Pick the category that best fits this circle  Rent, Family, Education, Business, and more. Categories help you see where your money is going and personalize your dashboard.',
   },
   step3: {
     icon: Banknote,
     title: 'Contribution & Pool',
     body:
-      'Each member contributes the same amount every round. The "round pool" is what one person receives per round — contribution × members.\n\n' +
+      'Each member contributes the same amount every round. The "round pool" is what one person receives per round  contribution × members.\n\n' +
       'For Daily or Weekly circles, you can also pick specific days of the week. For Monthly, pick specific dates of the month.',
   },
   step4: {
@@ -272,15 +272,15 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     icon: Users,
     title: 'Invite Members',
     body:
-      'You can choose how members join — invite-only (strict, you control who joins) or share a link/code with anyone you trust.\n\n' +
+      'You can choose how members join  invite-only (strict, you control who joins) or share a link/code with anyone you trust.\n\n' +
       'If you choose invite-only, add members by email, phone, or public ID. Each gets an email invite they must accept.\n\n' +
-      'If you choose link-based, you can share a code with anyone — the circle fills up to the member limit.',
+      'If you choose link-based, you can share a code with anyone  the circle fills up to the member limit.',
   },
   step6: {
     icon: CheckCircle,
     title: 'Review & Create',
     body:
-      'Double-check everything — contribution, category, penalties, rotation, and invite mode. Tap "Create circle" and enter your PIN.\n\n' +
+      'Double-check everything  contribution, category, penalties, rotation, and invite mode. Tap "Create circle" and enter your PIN.\n\n' +
       "After creation, you'll get an invite code and link you can share with members. The circle begins when you press Start on the circle page.",
   },
 }
@@ -504,7 +504,7 @@ export default function CreateCircle() {
       daysOfWeek: parsedDaysOfWeek ?? prev.daysOfWeek,
       datesOfMonth: parsedDatesOfMonth ?? prev.datesOfMonth,
       isLastDayOfMonth: parsedIsLastDay ?? prev.isLastDayOfMonth,
-      // Templates don't specify penalty / deposit — disable penalty
+      // Templates don't specify penalty / deposit  disable penalty
       enablePenalty: false,
       penaltyAmount: '',
     }))
@@ -1048,7 +1048,7 @@ export default function CreateCircle() {
             type: 'success',
             message: `"${form.name}" circle created${
               members.length > 0
-                ? ` — ${members.length} invite${members.length === 1 ? '' : 's'} sent`
+                ? `  ${members.length} invite${members.length === 1 ? '' : 's'} sent`
                 : ''
             }!`,
           },
@@ -1059,7 +1059,7 @@ export default function CreateCircle() {
       setCreatedCircle({
         publicId: String(response.data.circleId),
         name: form.name,
-        categoryName: selectedCategory?.name ?? '—',
+        categoryName: selectedCategory?.name ?? '',
         memberCount: form.memberCount,
         contributionAmount: contribution,
         totalRounds: response.data.totalRounds,
@@ -1308,7 +1308,7 @@ export default function CreateCircle() {
             style={{ color: themeColors.mid }}
           >
             Savings circles aren't available right now. We're rolling this out
-            gradually — please check back shortly.
+            gradually  please check back shortly.
           </p>
 
           <button
@@ -1473,7 +1473,7 @@ export default function CreateCircle() {
                 style={{ color: themeColors.mid }}
               >
                 A dedicated wallet has been created for this circle. Your
-                contributions and payouts flow through it — separate from your
+                contributions and payouts flow through it  separate from your
                 main PENNIEWAIT balance and other wallets.
               </p>
             </div>
@@ -1779,7 +1779,7 @@ export default function CreateCircle() {
                 className="mt-0.5 text-[11px] leading-[1.5]"
                 style={{ color: themeColors.mid }}
               >
-                Pick a preset circle — we'll prefill what we can. You can still
+                Pick a preset circle  we'll prefill what we can. You can still
                 edit.
               </p>
             </div>
@@ -1823,7 +1823,7 @@ export default function CreateCircle() {
                 style={{ color: themeColors.charcoal }}
               >
                 We've prefilled this from a template. Feel free to change
-                anything — nothing is locked.
+                anything  nothing is locked.
               </p>
             </div>
           </div>
@@ -1836,7 +1836,7 @@ export default function CreateCircle() {
             borderColor: themeColors.border,
           }}
         >
-          {/* ─── STEP 1 — Details ─── */}
+          {/* ─── STEP 1  Details ─── */}
           {currentStep === 1 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -1962,7 +1962,7 @@ export default function CreateCircle() {
             </div>
           )}
 
-          {/* ─── STEP 2 — Category ─── */}
+          {/* ─── STEP 2  Category ─── */}
           {currentStep === 2 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2129,7 +2129,7 @@ export default function CreateCircle() {
             </div>
           )}
 
-          {/* ─── STEP 3 — Contribution ─── */}
+          {/* ─── STEP 3  Contribution ─── */}
           {currentStep === 3 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2482,7 +2482,7 @@ export default function CreateCircle() {
             </div>
           )}
 
-          {/* ─── STEP 4 — Rules ─── */}
+          {/* ─── STEP 4  Rules ─── */}
           {currentStep === 4 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2934,7 +2934,7 @@ export default function CreateCircle() {
             </div>
           )}
 
-          {/* ─── STEP 5 — Members ─── */}
+          {/* ─── STEP 5  Members ─── */}
           {currentStep === 5 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2994,7 +2994,7 @@ export default function CreateCircle() {
                     style={{ color: themeColors.mid }}
                   >
                     You're automatically included in the {form.memberCount}{' '}
-                    members. A separate circle wallet will be created for you —
+                    members. A separate circle wallet will be created for you 
                     separate from your main PENNIEWAIT balance. You're also included
                     in the payout rotation.
                   </p>
@@ -3355,7 +3355,7 @@ export default function CreateCircle() {
                             className="mt-1 text-[10px] leading-[1.5]"
                             style={{ color: themeColors.mid }}
                           >
-                            No PENNIEWAIT account yet — they'll create one when they
+                            No PENNIEWAIT account yet  they'll create one when they
                             accept the invite.
                           </p>
                         )}
@@ -3607,8 +3607,8 @@ export default function CreateCircle() {
                   style={{ color: themeColors.mid }}
                 >
                   {form.inviteOnly
-                    ? 'Each added member will receive an email invite. They must click the link and accept before the circle can start. Only they can join — the invite code is locked to the members you invite.'
-                    : 'You can still add specific members here — they get an email invite. Everyone else can join by using the invite code you share after creating the circle.'}
+                    ? 'Each added member will receive an email invite. They must click the link and accept before the circle can start. Only they can join  the invite code is locked to the members you invite.'
+                    : 'You can still add specific members here  they get an email invite. Everyone else can join by using the invite code you share after creating the circle.'}
                 </p>
               </DismissibleHint>
 
@@ -3636,7 +3636,7 @@ export default function CreateCircle() {
                       {form.memberCount - 1 - members.length === 1 ? '' : 's'}
                       {form.inviteOnly
                         ? ', or create the circle now and invite more later.'
-                        : ' — or let others join with the invite code.'}
+                        : '  or let others join with the invite code.'}
                     </p>
                   </div>
                 )}
@@ -3795,7 +3795,7 @@ export default function CreateCircle() {
                     />
                     <p className="text-[11px]" style={{ color: '#D97706' }}>
                       If fewer than {MIN_MEMBERS} members have joined when you
-                      press Start, the circle will not start — PENNIEWAIT will wait
+                      press Start, the circle will not start ENNIEWAIT will wait
                       for the minimum to be reached.
                     </p>
                   </div>
@@ -3804,7 +3804,7 @@ export default function CreateCircle() {
             </div>
           )}
 
-          {/* ─── STEP 6 — Review ─── */}
+          {/* ─── STEP 6 eview ─── */}
           {currentStep === 6 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -3872,14 +3872,14 @@ export default function CreateCircle() {
                 <ReviewRow
                   icon={Tag}
                   label="Circle name"
-                  value={form.name || '—'}
+                  value={form.name || '-'}
                   themeColors={themeColors}
                   showDivider
                 />
                 <ReviewRow
                   icon={LayoutGrid}
                   label="Category"
-                  value={selectedCategory?.name ?? '—'}
+                  value={selectedCategory?.name ?? '-'}
                   themeColors={themeColors}
                   showDivider
                 />
@@ -4067,7 +4067,7 @@ export default function CreateCircle() {
                         className="text-[12px]"
                         style={{ color: themeColors.mid }}
                       >
-                        No other members yet — you'll get an invite code after
+                        No other members yet  you'll get an invite code after
                         creating the circle to{' '}
                         {form.inviteOnly ? 'send to invitees' : 'share'}.
                       </p>
@@ -4369,7 +4369,7 @@ export default function CreateCircle() {
           <div className="space-y-2 text-[13px] leading-[1.65]">
             {currentTour.body.split('\n').map((line, i) => {
               if (line.startsWith('•')) {
-                const [label, ...rest] = line.slice(1).trim().split('—')
+                const [label, ...rest] = line.slice(1).trim().split('')
                 return (
                   <div key={i} className="flex items-start gap-2">
                     <span
@@ -4380,7 +4380,7 @@ export default function CreateCircle() {
                       <strong style={{ color: themeColors.charcoal }}>
                         {label.trim()}
                       </strong>
-                      {rest.length > 0 && ` — ${rest.join('—').trim()}`}
+                      {rest.length > 0 && `  ${rest.join('').trim()}`}
                     </p>
                   </div>
                 )

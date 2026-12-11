@@ -1088,7 +1088,7 @@ export default function WalletAutomationPage() {
                     wallet
                       ? `Always tops up to ${formatCurrency(
                           wallet.targetAmount
-                        )} — the same amount this wallet started with.`
+                        )}  the same amount this wallet started with.`
                       : 'Tops up to the same amount the wallet started with.'
                   }
                   themeColors={themeColors}
@@ -1219,7 +1219,7 @@ export default function WalletAutomationPage() {
                   >
                     Normally, a refill is skipped when your main balance can't
                     cover the full refill amount. Turn this on to refill anyway
-                    — with whatever amount is available. The wallet gets a
+                     with whatever amount is available. The wallet gets a
                     partial top-up instead of nothing.
                   </p>
                 </div>
@@ -1306,7 +1306,7 @@ export default function WalletAutomationPage() {
                     className="mt-1 text-[11px]"
                     style={{ color: themeColors.mid }}
                   >
-                    Disabled — refills fire with any remaining main balance,
+                    Disabled  refills fire with any remaining main balance,
                     even below your refill amount.
                   </p>
                 ) : errors.minMainBalance ? (

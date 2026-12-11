@@ -114,7 +114,7 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     icon: LayoutGrid,
     title: 'Choose a Category',
     body:
-      'Pick the category that best fits this wallet — Rent, Family, Education, and more. Categories help you see where your money is going and personalize your dashboard.',
+      'Pick the category that best fits this wallet  Rent, Family, Education, and more. Categories help you see where your money is going and personalize your dashboard.',
   },
   step3: {
     icon: Shield,
@@ -141,7 +141,7 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     icon: CheckCircle,
     title: 'Review & Confirm',
     body:
-      'Double-check everything here — the target amount, category, trustee, bank account, and total charge. If everything looks right, tap "Create Wallet" and enter your PIN. That\'s it!',
+      'Double-check everything here the target amount, category, trustee, bank account, and total charge. If everything looks right, tap "Create Wallet" and enter your PIN. That\'s it!',
   },
 }
 
@@ -669,7 +669,7 @@ export default function CreateTrusteeWallet() {
             style={{ color: themeColors.mid }}
           >
             Trustee wallets aren't available right now. We're rolling this out
-            gradually — please check back shortly.
+            gradually ase check back shortly.
           </p>
 
           <button
@@ -796,7 +796,7 @@ export default function CreateTrusteeWallet() {
                 className="text-[13px] font-semibold"
                 style={{ color: themeColors.charcoal }}
               >
-                {selectedTrustee ? trusteeDisplayName(selectedTrustee) : '—'}
+                {selectedTrustee ? trusteeDisplayName(selectedTrustee) : '-'}
               </span>
             </div>
 
@@ -813,7 +813,7 @@ export default function CreateTrusteeWallet() {
                 className="text-[13px] font-semibold"
                 style={{ color: themeColors.charcoal }}
               >
-                {selectedBank ? selectedBank.bankName : '—'}
+                {selectedBank ? selectedBank.bankName : '-'}
               </span>
             </div>
 
@@ -830,7 +830,7 @@ export default function CreateTrusteeWallet() {
                 className="text-[13px] font-semibold"
                 style={{ color: themeColors.charcoal }}
               >
-                {selectedCategory?.name ?? '—'}
+                {selectedCategory?.name ?? '-'}
               </span>
             </div>
           </div>
@@ -996,7 +996,7 @@ export default function CreateTrusteeWallet() {
                 className="mt-0.5 text-[11px] leading-[1.5]"
                 style={{ color: themeColors.mid }}
               >
-                Pick a preset trustee wallet — we'll prefill what we can. You
+                Pick a preset trustee wallet  we'll prefill what we can. You
                 can still edit.
               </p>
             </div>
@@ -1041,7 +1041,7 @@ export default function CreateTrusteeWallet() {
                 style={{ color: themeColors.charcoal }}
               >
                 We've prefilled this from a template. Feel free to change
-                anything — nothing is locked.
+                anything  nothing is locked.
               </p>
             </div>
           </div>
@@ -1054,7 +1054,7 @@ export default function CreateTrusteeWallet() {
             borderColor: themeColors.border,
           }}
         >
-          {/* ─── STEP 1 — Details ─── */}
+          {/* ─── STEP 1  Details ─── */}
           {currentStep === 1 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -1202,7 +1202,7 @@ export default function CreateTrusteeWallet() {
             </div>
           )}
 
-          {/* ─── STEP 2 — Category ─── */}
+          {/* ─── STEP 2  Category ─── */}
           {currentStep === 2 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -1379,7 +1379,7 @@ export default function CreateTrusteeWallet() {
             </div>
           )}
 
-          {/* ─── STEP 3 — Trustee ─── */}
+          {/* ─── STEP 3  Trustee ─── */}
           {currentStep === 3 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -1469,7 +1469,7 @@ export default function CreateTrusteeWallet() {
                     style={{ color: themeColors.mid }}
                   >
                     You need at least one verified trustee before you can
-                    create a trustee wallet. Invite someone you trust — they'll
+                    create a trustee wallet. Invite someone you trust  they'll
                     accept via email.
                   </p>
 
@@ -1620,7 +1620,7 @@ export default function CreateTrusteeWallet() {
                       className="text-[11.5px] leading-[1.55]"
                       style={{ color: themeColors.mid }}
                     >
-                      You can't skip this step. A trustee is required — that's
+                      You can't skip this step. A trustee is required that's
                       the whole point of this wallet. No money moves without
                       their approval.
                     </p>
@@ -1649,7 +1649,7 @@ export default function CreateTrusteeWallet() {
             </div>
           )}
 
-          {/* ─── STEP 4 — Bank ─── */}
+          {/* ─── STEP 4  Bank ─── */}
           {currentStep === 4 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -1915,7 +1915,7 @@ export default function CreateTrusteeWallet() {
             </div>
           )}
 
-          {/* ─── STEP 5 — Amount ─── */}
+          {/* ─── STEP 5 Amount ─── */}
           {currentStep === 5 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2117,13 +2117,13 @@ export default function CreateTrusteeWallet() {
                     one-time
                   </strong>{' '}
                   charge. Every release from this wallet arrives at its full
-                  amount — nothing else is deducted.
+                  amount  nothing else is deducted.
                 </p>
               </div>
             </div>
           )}
 
-          {/* ─── STEP 6 — Review ─── */}
+          {/* ─── STEP 6  Review ─── */}
           {currentStep === 6 && (
             <div>
               <div className="mb-5 flex items-start justify-between gap-3">
@@ -2276,7 +2276,7 @@ export default function CreateTrusteeWallet() {
                     >
                       {selectedTrustee
                         ? trusteeDisplayName(selectedTrustee)
-                        : '—'}
+                        : ''}
                     </p>
                     <p
                       className="text-[11px]"
@@ -2308,7 +2308,7 @@ export default function CreateTrusteeWallet() {
                       className="text-[13px] font-semibold"
                       style={{ color: themeColors.charcoal }}
                     >
-                      {selectedBank?.bankName ?? '—'}
+                      {selectedBank?.bankName ?? ''}
                     </p>
                     <p
                       className="text-[11px] tracking-wider"
@@ -2503,7 +2503,7 @@ export default function CreateTrusteeWallet() {
           <div className="space-y-2 text-[13px] leading-[1.65]">
             {currentTour.body.split('\n').map((line, i) => {
               if (line.startsWith('•')) {
-                const [label, ...rest] = line.slice(1).trim().split('—')
+                const [label, ...rest] = line.slice(1).trim().split('')
                 return (
                   <div key={i} className="flex items-start gap-2">
                     <span
@@ -2514,7 +2514,7 @@ export default function CreateTrusteeWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         {label.trim()}
                       </strong>
-                      {rest.length > 0 && ` — ${rest.join('—').trim()}`}
+                      {rest.length > 0 && `  ${rest.join('').trim()}`}
                     </p>
                   </div>
                 )

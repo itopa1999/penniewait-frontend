@@ -32,7 +32,7 @@ export default defineConfig([
       }],
 
       // ─────────────────────────────────────────────────────────────
-      // React 19 compiler rules — advisory for now.
+      // React 19 compiler rules  advisory for now.
       // These require real refactors (useMemo, useCallback, moving
       // components out of render). Downgrade to warnings so CI passes
       // while we clean up the codebase file by file.

@@ -91,19 +91,19 @@ const TAB_TOURS: Record<TourKey, TabTour> = {
     icon: Wallet,
     title: 'Overview',
     body:
-      'See everything about this wallet at a glance. The top of the page shows the money in this wallet right now — what\u2019s still locked, what\u2019s available to use, and what\u2019s been released so far.',
+      'See everything about this wallet at a glance. The top of the page shows the money in this wallet right now  what\u2019s still locked, what\u2019s available to use, and what\u2019s been released so far.',
   },
   activities: {
     icon: History,
     title: 'Activities',
     body:
-      'Two views here: **Transactions** shows every money movement inside the wallet — deposits, releases, and manual transfers. **Payouts** shows only the moments when money left your wallet and landed in your linked bank account.',
+      'Two views here: **Transactions** shows every money movement inside the wallet  deposits, releases, and manual transfers. **Payouts** shows only the moments when money left your wallet and landed in your linked bank account.',
   },
   schedule: {
     icon: CalendarDays,
     title: 'Schedule',
     body:
-      'See every past, current, and projected release. Switch between **List** view for a scrollable timeline or **Calendar** view to see releases plotted on a month grid — tap a date to see that day\u2019s releases.',
+      'See every past, current, and projected release. Switch between **List** view for a scrollable timeline or **Calendar** view to see releases plotted on a month grid  tap a date to see that day\u2019s releases.',
   },
   bank: {
     icon: Banknote,
@@ -115,7 +115,7 @@ const TAB_TOURS: Record<TourKey, TabTour> = {
     icon: Zap,
     title: 'Utility',
     body:
-      'This wallet buys a utility for you on every release — data, airtime, cable, or electricity. You can see exactly what will be purchased here.',
+      'This wallet buys a utility for you on every release  data, airtime, cable, or electricity. You can see exactly what will be purchased here.',
   },
 }
 
@@ -159,7 +159,7 @@ const DESTINATION_META: Record<
     description:
       'Every release is sent to your linked bank account automatically.',
     balanceNote:
-      'Money here is in transit — it leaves for your bank on each release.',
+      'Money here is in transit  it leaves for your bank on each release.',
     balanceNoteTone: 'neutral',
     heroLabel: 'Total released to bank',
     heroNote:
@@ -171,7 +171,7 @@ const DESTINATION_META: Record<
     label: 'Keep in wallet balance',
     shortLabel: 'Wallet',
     description:
-      'Releases stay in this wallet — pay bills inside PENNIEWAIT or withdraw to your bank.',
+      'Releases stay in this wallet  pay bills inside PENNIEWAIT or withdraw to your bank.',
     balanceNote:
       '\u201cAvailable to use\u201d is what you can spend or withdraw right now. Each release lands here and stays until you use it.',
     balanceNoteTone: 'positive',
@@ -185,7 +185,7 @@ const DESTINATION_META: Record<
     label: 'Send to main account',
     shortLabel: 'Main balance',
     description:
-      'Releases go back to your main PENNIEWAIT account balance — not a separate wallet.',
+      'Releases go back to your main PENNIEWAIT account balance  not a separate wallet.',
     balanceNote:
       'The balance here tracks what will move to your main account. It doesn\u2019t sit here.',
     balanceNoteTone: 'neutral',
@@ -201,7 +201,7 @@ const DESTINATION_META: Record<
     description:
       'Releases auto-fund airtime, data, cable TV, or electricity.',
     balanceNote:
-      'Nothing stays in this wallet — each release buys your utility directly.',
+      'Nothing stays in this wallet  each release buys your utility directly.',
     balanceNoteTone: 'warn',
     heroLabel: 'Total spent on utilities',
     heroNote:
@@ -1730,7 +1730,7 @@ export default function WalletDetailPage() {
                     className="text-[14px] font-semibold"
                     style={{ color: themeColors.charcoal }}
                   >
-                    {wallet.categoryName || '—'}
+                    {wallet.categoryName || ''}
                   </p>
                 </div>
 
@@ -1754,7 +1754,7 @@ export default function WalletDetailPage() {
                     className="text-[14px] font-semibold capitalize"
                     style={{ color: themeColors.charcoal }}
                   >
-                    {wallet.frequency || '—'}
+                    {wallet.frequency || ''}
                   </p>
                 </div>
               </div>
@@ -1778,7 +1778,7 @@ export default function WalletDetailPage() {
                       className="text-[14px] font-semibold"
                       style={{ color: themeColors.charcoal }}
                     >
-                      {wallet.scheduleDescription || '—'}
+                      {wallet.scheduleDescription || ''}
                     </p>
                   </div>
                   <div className="text-right">
@@ -2990,7 +2990,7 @@ export default function WalletDetailPage() {
                   </p>
                   <p className="mt-1 text-[12px]">
                     {payoutDestination === 'bank'
-                      ? 'This wallet sends releases to a bank — link one so future releases have a destination.'
+                      ? 'This wallet sends releases to a bank  link one so future releases have a destination.'
                       : 'Releases stay inside this wallet. Add a bank so you can withdraw when you want.'}
                   </p>
                   <button
@@ -3099,7 +3099,7 @@ export default function WalletDetailPage() {
                       className="text-[13px] font-semibold capitalize"
                       style={{ color: themeColors.charcoal }}
                     >
-                      {wallet.utilityType || '—'}
+                      {wallet.utilityType || ''}
                     </span>
                   </div>
 
@@ -3344,7 +3344,7 @@ export default function WalletDetailPage() {
                     className="text-[13px] font-semibold capitalize"
                     style={{ color: themeColors.charcoal }}
                   >
-                    {wallet.frequency || '—'}
+                    {wallet.frequency || ''}
                   </span>
                 </div>
 

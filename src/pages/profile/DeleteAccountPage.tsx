@@ -374,7 +374,7 @@ export default function DeleteAccountPage() {
               style={mutedStyle}
             >
               If you ever want to come back, our support team will be happy
-              to help you set up a new account. Reach out any time — we'd
+              to help you set up a new account. Reach out any time  we'd
               love to have you again.
             </p>
           </div>

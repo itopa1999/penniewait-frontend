@@ -29,7 +29,7 @@ export default function ForbiddenPage() {
     sessionStorage.removeItem('forbiddenFrom')
   }, [])
 
-  // Hard guard — no message, no page. Synchronous redirect.
+  // Hard guard  no message, no page. Synchronous redirect.
   if (!message) {
     return <Navigate to="/dashboard" replace />
   }
@@ -103,7 +103,7 @@ export default function ForbiddenPage() {
           </Button>
         </div>
 
-        {/* Logout Button — same pattern as Settings */}
+        {/* Logout Button  same pattern as Settings */}
         <button
           type="button"
           onClick={handleLogout}
@@ -130,7 +130,7 @@ export default function ForbiddenPage() {
           )}
         </button>
 
-        {/* Branding — logo image */}
+        {/* Branding  logo image */}
         <div className="mt-10 flex flex-col items-center gap-2">
           <img
             src={LOGO_URL}

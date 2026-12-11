@@ -146,7 +146,7 @@ const isCircle = (wallet: WalletItem): boolean =>
   (wallet.type ?? '').toLowerCase() === 'circle'
 
 // ─────────────────────────────────────────────────────────────
-// Category icon wrapper — resolves the icon inside its own
+// Category icon wrapper  resolves the icon inside its own
 // component so React Compiler treats it as a stable subtree.
 // ─────────────────────────────────────────────────────────────
 function WalletCategoryIcon({
@@ -226,7 +226,7 @@ const SearchBar = ({
   )
 }
 
-// Wallet Card Component — type-aware with unique colors
+// Wallet Card Component  type-aware with unique colors
 const WalletCard = ({
   wallet,
   onClick,
@@ -349,7 +349,7 @@ const WalletCard = ({
               {trusteeWallet
                 ? 'Every release needs trustee approval'
                 : circleWallet
-                ? 'Group savings — rotating payouts'
+                ? 'Group savings  rotating payouts'
                 : wallet.scheduleDescription}
             </p>
           </div>

@@ -18,7 +18,7 @@ export default function LockedPage() {
   const [isLoggingOut, setIsLoggingOut] = useState(false)
 
   // Read the message synchronously on the very first render.
-  // If there's no valid message, we return <Navigate> below — the
+  // If there's no valid message, we return <Navigate> below  the
   // user never sees a flash of the page or a blank frame.
   const [message] = useState<string | null>(() => {
     const stored = sessionStorage.getItem('lockedMessage')
@@ -36,7 +36,7 @@ export default function LockedPage() {
     sessionStorage.removeItem('lockedFrom')
   }, [])
 
-  // Hard guard — no message, no page. Synchronous redirect.
+  // Hard guard  no message, no page. Synchronous redirect.
   if (!message) {
     return <Navigate to="/dashboard" replace />
   }
@@ -110,7 +110,7 @@ export default function LockedPage() {
           </Button>
         </div>
 
-        {/* Logout Button — same pattern as Settings */}
+        {/* Logout Button  same pattern as Settings */}
         <button
           type="button"
           onClick={handleLogout}
@@ -137,7 +137,7 @@ export default function LockedPage() {
           )}
         </button>
 
-        {/* Branding — logo image */}
+        {/* Branding  logo image */}
         <div className="mt-10 flex flex-col items-center gap-2">
           <img
             src={LOGO_URL}

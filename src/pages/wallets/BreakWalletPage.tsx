@@ -509,7 +509,7 @@ export default function BreakWalletPage() {
             <strong style={{ color: themeColors.charcoal }}>
               {walletName.toLowerCase()}
             </strong>. Closing the wallet releases the remaining amount to your linked
-            bank account — but a fee applies.
+            bank account  but a fee applies.
           </p>
 
           <div className="mt-4 space-y-3">

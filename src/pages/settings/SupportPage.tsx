@@ -36,7 +36,7 @@ const faqs: FAQItem[] = [
   {
     id: 3,
     question: 'What happens to unused money?',
-    answer: 'When a release happens and you don\'t spend it, the amount stays inside the wallet as available balance. It does not roll over or stack — each new release simply adds to what\'s already available. You can spend it or withdraw it whenever you want.',
+    answer: 'When a release happens and you don\'t spend it, the amount stays inside the wallet as available balance. It does not roll over or stack  each new release simply adds to what\'s already available. You can spend it or withdraw it whenever you want.',
   },
   {
     id: 4,

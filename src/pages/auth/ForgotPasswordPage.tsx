@@ -84,7 +84,7 @@ function maskIdentifier(value: string): string {
     return `${visibleStart}${'*'.repeat(asteriskCount)}@${domain}`
   }
 
-  // Phone masking — show first 3 and last 2 digits
+  // Phone masking  show first 3 and last 2 digits
   const digits = value.replace(/\D/g, '')
   if (digits.length <= 5) return value
   const masked = '*'.repeat(Math.max(0, digits.length - 5))

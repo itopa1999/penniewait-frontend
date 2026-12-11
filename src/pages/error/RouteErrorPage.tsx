@@ -40,7 +40,7 @@ export default function RouteErrorPage() {
           className="mt-3 max-w-[340px] text-center text-[14px] leading-[1.6]"
           style={{ color: themeColors.mid }}
         >
-          We couldn't load this screen. This is usually temporary — try
+          We couldn't load this screen. This is usually temporary  try
           again, or head back to where you were.
         </p>
 

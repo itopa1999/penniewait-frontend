@@ -422,7 +422,7 @@ export default function TransactionsPage() {
                       {t.title || getTransactionTypeLabel(t.type)}
                     </p>
 
-                    {/* Wallet name — only when it exists and differs from the title */}
+                    {/* Wallet name  only when it exists and differs from the title */}
                     {t.walletName && (
                       <p
                         className="mt-0.5 flex items-center gap-1 truncate text-[11px]"
