@@ -215,7 +215,7 @@ function AgreementContent() {
         </div>
 
         <p className="mb-1 text-[12px]" style={{ color: themeColors.mid }}>
-          Step 3 of 5
+          Step 4 of 6
         </p>
 
         <h1

@@ -90,7 +90,7 @@ function PinSetupForm() {
         </div>
 
         <p className="mb-1 text-[13px]" style={{ color: themeColors.mid }}>
-          Step 2 of 5
+          Step 3 of 6
         </p>
 
         <h1

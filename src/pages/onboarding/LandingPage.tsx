@@ -473,8 +473,7 @@ const footerColumns = [
     links: [
       { label: 'Wallet types', to: '#wallet-types' },
       { label: 'How it works', to: '/how-it-works' },
-      { label: 'Wallets', to: '/dashboard' },
-      { label: 'Go to app', to: '/welcome' },
+      { label: 'Wallet', to: '/wallet' },
     ],
   },
   {
@@ -487,10 +486,8 @@ const footerColumns = [
   {
     title: 'Legal',
     links: [
-      { label: 'Terms', to: '/legal/terms' },
-      { label: 'Privacy', to: '/legal/privacy' },
-      { label: 'Cookies', to: '/legal/privacy' },
-      { label: 'Licences', to: '/legal/terms' },
+      { label: 'Terms & Privacy', to: '/legal' },
+      { label: 'Cookies', to: '/legal/cookies' },
     ],
   },
 ]
@@ -644,7 +641,7 @@ export default function LandingPage() {
     setRedirectLeft(REDIRECT_SECONDS)
   }
 
-  const handleNav = (to: string, label: string = '') => {
+  const handleNav = (to: string) => {
     if (to.startsWith('#')) {
       const el = document.querySelector(to)
       if (el) {
@@ -656,7 +653,7 @@ export default function LandingPage() {
       window.scrollTo({ top: 0, behavior: 'smooth' })
       return
     }
-    goTo(to, label || to)
+    navigate(to)
   }
 
   const cancelRedirect = () => {
@@ -871,7 +868,7 @@ export default function LandingPage() {
                 type="button"
                 onClick={() => {
                   setIsMenuOpen(false)
-                  handleNav('#contact', 'Contact')
+                  handleNav('#contact')
                 }}
                 className="rounded-xl px-3 py-3 text-left text-sm font-medium"
                 style={{ color: themeColors.charcoal }}
@@ -2456,7 +2453,7 @@ export default function LandingPage() {
             </div>
             <button
               type="button"
-              onClick={() => handleNav('#faq', 'FAQ')}
+              onClick={() => handleNav('#faq')}
               className="group inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-xs font-semibold transition-colors sm:text-sm"
               style={{
                 borderColor: hairlineStrong,
@@ -2581,7 +2578,7 @@ export default function LandingPage() {
                       <li key={link.label}>
                         <button
                           type="button"
-                          onClick={() => handleNav(link.to, link.label)}
+                          onClick={() => handleNav(link.to)}
                           className="text-sm transition-opacity hover:opacity-70"
                           style={{ color: themeColors.mid }}
                         >

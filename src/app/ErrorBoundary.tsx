@@ -1,6 +1,5 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react'
 import { AlertOctagon, ArrowLeft, RefreshCw } from 'lucide-react'
-import { useTheme } from '../hooks/useTheme'
 import { colors, darkColors } from '../styles/tokens'
 
 interface Props {
@@ -12,7 +11,9 @@ interface State {
 }
 
 function ErrorFallback() {
-  const { isDark } = useTheme()
+  const isDark =
+    typeof document !== 'undefined' &&
+    document.documentElement.classList.contains('dark')
   const themeColors = isDark ? darkColors : colors
 
   const handleReload = () => {
